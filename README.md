@@ -1,49 +1,69 @@
-## Hey there! I am Itai Mizlish <img src="https://github.com/abdoachhoubi/abdoachhoubi/blob/main/gifs/Hi.gif" width="30">
+<a href="https://itaimiz.com"><img src="assets/banner.jpg" width="100%" alt="Ink drawing of a robot car beside the words: I teach robots to see. Itai Mizlish, ML and computer-vision engineer."></a>
 
-### About me
-
-Machine Learning Engineer specializing in computer vision & GenAI for edge devices. I ship real-time depth, detection, and VLM pipelines on Jetson/RK3588/Hailo—optimized, quantized, and production-ready. When I’m off the clock, I’m traveling by TARDIS. ![](https://github.com/itaim18/itaim18/blob/main/tardisEmoji1.png) 
-<img alt="Night Coding" src="https://www.mandatory.com/wp-content/uploads/sites/10/gallery/perfect-pop-culture-gifs-for-every-mood/1-pop-culture-gifs-every-mood-optimistic.gif" width="360" align="right" />
-
-### 🛠 &nbsp;Tech Stack
-
-<p>
-  <a href="https://radxa.com/" title="Radxa"><img src="https://avatars.githubusercontent.com/u/6084967?s=280&v=4" width="22" height="22" alt="Radxa"></a>
-  <a href="https://www.rock-chips.com/" title="Rockchip"><img src="https://avatars.githubusercontent.com/u/15191623?s=280&v=4" width="22" height="22" alt="Rockchip"></a>
-  <a href="https://hailo.ai/" title="Hailo"><img src="https://us1.discourse-cdn.com/flex015/uploads/hailo/original/1X/08a6adbdb79b44bb7c9bc7dd52ee4221d666a9a3.png" width="22" height="22" alt="Hailo"></a>
-  <a href="https://pytorch.org/" title="PyTorch"><img src="https://github.com/get-icon/geticon/raw/master/icons/pytorch.svg" width="22" height="22" alt="PyTorch"></a>
-  <a href="https://opencv.org/" title="OpenCV"><img src="https://github.com/get-icon/geticon/raw/master/icons/opencv.svg" width="22" height="22" alt="OpenCV"></a>
-  <a href="https://onnx.ai/" title="ONNX"><img src="https://www.edge-ai-vision.com/wp-content/uploads/2018/10/mlogo.png" width="22" height="22" alt="ONNX"></a>
-  <a href="https://developer.nvidia.com/tensorrt" title="TensorRT"><img src="https://d1uevawj71pji9.cloudfront.net/img/product/7540d9b8-7c82-46f0-9b4d-a879e78d9af3.png" width="22" height="22" alt="TensorRT"></a>
-  <a href="https://www.tensorflow.org/lite" title="TensorFlow Lite"><img src="https://github.com/get-icon/geticon/raw/master/icons/tensorflow.svg" width="22" height="22" alt="TFLite"></a>
-  <a href="https://www.intel.com/openvino" title="OpenVINO"><img src="https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-07/openvino-logo.png" width="22" height="22" alt="OpenVINO"></a>
-  <a href="https://developer.nvidia.com/embedded/jetson" title="NVIDIA Jetson"><img src="https://www.jetson-ai-lab.com/images/jetson-for-dev-ai-labs-icon-2974266-r3_ai-lab-text-generation-28.png" width="22" height="22" alt="Jetson"></a>
-  <a href="https://www.raspberrypi.com/" title="Raspberry Pi"><img src="https://github.com/get-icon/geticon/raw/master/icons/raspberry-pi.svg" width="22" height="22" alt="Raspberry Pi"></a>
-  <a href="https://www.ros.org/" title="ROS2"><img src="https://avatars.githubusercontent.com/u/3979232?s=280&v=4" width="22" height="22" alt="ROS2"></a>
-  <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://www.svgrepo.com/show/330413/fastapi.svg" width="22" height="22" alt="FastAPI"></a>
-  <a href="https://www.docker.com/" title="Docker"><img src="https://github.com/get-icon/geticon/raw/master/icons/docker-icon.svg" width="22" height="22" alt="Docker"></a>
-  <a href="https://git-scm.com/" title="Git"><img src="https://github.com/get-icon/geticon/raw/master/icons/git-icon.svg" width="22" height="22" alt="Git"></a>
+<p align="center">
+  <a href="https://itaimiz.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/itai-mizlish/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/itaimizlish"><b>Hugging Face</b></a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2611.32718"><b>Paper</b></a> &nbsp;·&nbsp;
+  <a href="https://youtu.be/q1AbvlfewmQ"><b>Talk</b></a>
 </p>
 
-<br/>
-<br/>
+Machine learning and algorithm engineer at **Algolight**, building real-time computer vision and edge AI for autonomous platforms, from sensor integration to deployment on NVIDIA Jetson. M.Sc. in Computer Science from Ariel University.
 
-Feel free to connect me on [LinkedIn](https://www.linkedin.com/in/itai-mizlish/)
-----
+## Seeing to Drive
 
-- 🔭 I’m currently working on [Depth Estimation](https://github.com/LiheYoung/Depth-Anything)
+<a href="https://itaim18.github.io/seeing-to-drive/"><img src="assets/pi-loop.webp" width="52%" align="right" alt="A robot car in simulation driving around obstacles, with its camera view, depth map and planned path"></a>
 
-<!--
-**itaim18/itaim18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Depth Anything quality, in real time, on a Raspberry Pi 5.**
 
-Here are some ideas to get you started:
+The depth transformer breaks when quantized for the Hailo-8L, so I distilled it into an attention-free student that runs on the chip, then built mapping, planning and SLAM on top.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **27.1 FPS** on the Hailo-8L
+- **8.2 of 10** goals reached without contact, real board in the loop
+
+[Project page](https://itaim18.github.io/seeing-to-drive/) · [Code](https://github.com/itaim18/DANIEL) · [Paper](https://arxiv.org/abs/2611.32718) · [Model](https://huggingface.co/itaimizlish/daniel-student-depth)
+
+<br clear="both">
+
+## More things I've built
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://youtu.be/q1AbvlfewmQ"><img src="assets/rover-cone.webp" width="100%" alt="A simulated rover driving to a green cone in a scanned yard"></a>
+      <br><b>A rover that learned in a scanned yard</b><br>
+      Real yard → Gaussian splats → Isaac Sim → a policy that drives from one camera.<br>
+      <a href="https://youtu.be/q1AbvlfewmQ">Watch the talk</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://itaim18.github.io/avata360-viewer/"><img src="assets/avata.webp" width="100%" alt="Flying through a Gaussian-splat reconstruction of a eucalyptus park"></a>
+      <br><b>Avata 360 reconstructions</b><br>
+      Two drone flights, rebuilt as splats, meshes and point clouds.<br>
+      <a href="https://itaim18.github.io/avata360-viewer/">Open the viewer</a> · <a href="https://github.com/itaim18/avata360-viewer">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://youtu.be/YSktRSgZsw4"><img src="assets/doorlock.webp" width="100%" alt="A face-recognition lock opening a garden gate"></a>
+      <br><b>AI door lock</b><br>
+      Face recognition on a Raspberry Pi 5 AI camera, opening a real gate.<br>
+      <a href="https://youtu.be/YSktRSgZsw4">Video</a> · <a href="https://github.com/itaim18/RPI5-AI-Doorlock">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/itaim18/PI-AI-fridge"><img src="assets/fridge.webp" width="100%" alt="Live detection of a bottle taken out of a fridge"></a>
+      <br><b>Smart fridge</b><br>
+      A Pi 5 that knows when the milk is gone.<br>
+      <a href="https://github.com/itaim18/PI-AI-fridge">Code</a>
+    </td>
+  </tr>
+</table>
+
+## Toolbox
+
+| | |
+|:--|:--|
+| **Edge** | NVIDIA Jetson · Hailo · Rockchip · Raspberry Pi · TensorRT · ONNX |
+| **Vision and ML** | PyTorch · OpenCV · depth estimation · detection · distillation · quantization |
+| **3D and robotics** | Gaussian splatting · photogrammetry · SLAM · ROS 2 · Isaac Sim |
+
+<sub>Off the clock, I travel by TARDIS. <img src="tardisEmoji1.png" height="18" alt="TARDIS"></sub>
