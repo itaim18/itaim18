@@ -60,10 +60,8 @@ The depth transformer breaks when quantized for the Hailo-8L, so I distilled it 
 
 ## Toolbox
 
-| | |
-|:--|:--|
-| **Edge** | NVIDIA Jetson · Hailo · Rockchip · Raspberry Pi · TensorRT · ONNX |
-| **Vision and ML** | PyTorch · OpenCV · depth estimation · detection · distillation · quantization |
-| **3D and robotics** | Gaussian splatting · photogrammetry · SLAM · ROS 2 · Isaac Sim |
+- **Edge**: NVIDIA Jetson · Hailo · Rockchip · Raspberry Pi · TensorRT · ONNX
+- **Vision and ML**: PyTorch · OpenCV · depth estimation · detection · distillation · quantization
+- **3D and robotics**: Gaussian splatting · photogrammetry · SLAM · ROS 2 · Isaac Sim
 
 <sub>Off the clock, I travel by TARDIS. <img src="tardisEmoji1.png" height="18" alt="TARDIS"></sub>
